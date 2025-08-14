@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Exercise</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="title">
+                <h1 class="logo">L</h1>
+                <h1 class="text-logo">Linglee</h1>
+            </div>
+            <div class="item">
+                <span class="material-symbols-outlined">
+                space_dashboard
+                </span>
+                <span class="text-dsc">Dashboard</span>
+            </div>
+            <div class="item">
+                <span class="material-symbols-outlined">
+                folder_copy
+                </span>
+                <span class="text-dsc">Classes</span>
+            </div>
+            <div class="item">
+                <span class="material-symbols-outlined">
+                developer_guide
+                </span>
+                <span class="text-dsc">Resources</span>
+            </div>
+            <div class="item">
+                <span class="material-symbols-outlined">
+                event_available
+                </span>
+                <span class="text-dsc">Learning plan</span>
+            </div>
+            <div class="item">
+                <span class="material-symbols-outlined">
+                chat
+                </span>
+                <span class="text-dsc">Chat</span>
+            </div>
+            <div class="item">
+                <span class="material-symbols-outlined">
+                settings
+                </span>
+                <span class="text-dsc">Settings</span>
+            </div>
+            <div class="upgrade">
+                <div class="images">
+                    <img src="./image/download.png" alt="folder">
+                </div>
+                <p>Upgrade to <b>PRO</b> for more resources.</p>
+                <a href="#">Upgrade</a>
+            </div>
+        </header>
+        <main>
+            <div class="title">
+                <p class="name">Dashboard</p>
+                <div class="date">
+                    <p>20 sep 2019, Friday</p>
+                    <span class="material-symbols-outlined">
+                    search
+                    </span>
+                </div>
+            </div>
+            <div class="welcom">
+                <div class="text">
+                    <h2>Welcome back Anna!</h2>
+                    <p>You've learned <b>80%</b> of your goal this week! Keep it up and inprove your results</p>
+                </div>
+                <div class="images">
+                    <img src="./image/web developer.png" alt="web developer">
+                </div>
+            </div>
+            <div class="bar">
+                <div class="left">
+                    <div class="title ">
+                        <h3>Latest results</h3>
+                        <div class="more date">
+                            <span>More</span>
+                            <span class="material-symbols-outlined">
+                            east
+                            </span>
+                        </div>
+                    </div>
+                    <div class="title sub-title">
+                        <div class="dsc">
+                            <p><b>Unit5- <span>Technology</span></b></p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line">
+                                <div></div>
+                            </div>
+                            <span>25%</span>
+                        </div>
+                    </div>
+                    <div class="title sub-title">
+                        <div class="dsc">
+                            <p><b>Unit12- <span>Ecology</span></b></p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line">
+                                <div id="ecology"></div>
+                            </div>
+                            <span>44%</span>
+                        </div>
+                    </div>
+                    <div class="title sub-title">
+                        <div class="dsc">
+                            <p><b>Unit9- <span>Realeslate</span></b></p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line">
+                                <div id="realeslate"></div>
+                            </div>
+                            <span>40%</span>
+                        </div>
+                    </div>
+                    <div class="title sub-title">
+                        <div class="dsc">
+                            <p><b>Unit8- <span>Education</span></b></p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line">
+                                <div id="education"></div>
+                            </div>
+                            <span>15%</span>
+                        </div>
+                    </div>
+                    <div class="title sub-title">
+                        <div class="dsc">
+                            <p><b>Unit16- <span>Job market</span></b></p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line">
+                                <div id="job-market"></div>
+                            </div>
+                            <span>76%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="right left">
+                    <div class="title ">
+                        <h3>Latest results</h3>
+                        <select name="time" id="time">
+                            <option value="last-week">Last week</option>
+                            <option value="Next-Week">Next Week</option>
+                            <option value="This-Week">This Week</option>
+                            <option value="todday">Today</option>
+                        </select>
+                    </div>
+                    <div class="week">
+                        <div class=" day">
+                            <p>Mon</p>
+                            <div class="week-line">
+                                <div class="gray-mon day-line" id="gray"></div>
+                                <div class="orange-mon day-line" id="orange"></div>
+                                <div class="blackblue-mon day-line" id="blackblue"></div>
+                            </div>
+                        </div>
+                        <div class=" day">
+                            <p>Tue</p>
+                            <div class="week-line">
+                                <div class="orange-tue day-line" id="orange"></div>
+                                <div class="blue-tue day-line" id="blue"></div>
+                            </div>
+                        </div>
+                        <div class=" day">
+                            <p>Wed</p>
+                            <div class="week-line">
+                                <div class="gray-wed day-line" id="gray"></div>
+                                <div class="blackblue-wed day-line" id="blackblue"></div>
+                                <div class="blue-tue wed-line" id="blue"></div>
+                            </div>
+                        </div>
+                        <div class=" day">
+                            <p>Thu</p>
+                            <div class="week-line">
+                                <div class="orange-thu day-line" id="orange"></div>
+                                <div class="blue-tue wed-line" id="blue"></div>
+                            </div>
+                        </div>
+                        <div class=" day">
+                            <p>Fri</p>
+                            <div class="week-line">
+                                <div class="orange-fri day-line" id="orange"></div>
+                                <div class="gray-fri day-line" id="gray"></div>
+                            </div>
+                        </div>
+                        <div class=" day">
+                            <p>Sat</p>
+                            <div class="week-line">
+                                <div class="blackblue-sat day-line" id="blackblue"></div>
+                                <div class="blue-sat day-line" id="blue"></div>
+                            </div>
+                        </div>
+                        <div class=" day">
+                            <p>Sun</p>
+                            <div class="week-line">
+                                <div class="orange-sun day-line" id="orange"></div>
+                                <div class="blackblue-sun day-line" id="blackblue"></div>
+                                <div class="blue-sun day-line" id="blue"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cicle">
+                        <div class="vocab">
+                            <div id="orange" class="bullet"></div>
+                            <span>Vocabulary</span>
+                        </div>
+                        <div class="vocab">
+                            <div id="blackblue" class="bullet"></div>
+                            <span>Grammar</span>
+                        </div>
+                        <div class="vocab">
+                            <div id="blue" class="bullet"></div>
+                            <span>Listening</span>
+                        </div>
+                        <div class="vocab">
+                            <div id="gray" class="bullet"></div>
+                            <span>Writing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="title footer">
+                <h3>Your course</h3>
+                <div class="more">
+                    <span>More</span>
+                    <span class="east material-symbols-outlined">
+                    east
+                    </span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="item">
+                    <div class="logo">
+                        <h4>B2</h4>
+                    </div>
+                    <div class="textdsc">
+                        <p>Business Enlish</p>
+                        <h4>Grammar</h4>
+                    </div>
+                    <span class="east material-symbols-outlined">
+                        east
+                    </span>
+                </div>
+                <div class="item" id="common">
+                    <div class="logo">
+                        <h4>B2</h4>
+                    </div>
+                    <div class="textdsc">
+                        <p>Common English</p>
+                        <h4>Phrasal Verb</h4>
+                    </div>
+                    <span class="east material-symbols-outlined">
+                        east
+                    </span>
+                </div>
+                <div class="item" id="spain">
+                    <div class="logo">
+                        <h4>C1</h4>
+                    </div>
+                    <div class="textdsc">
+                        <p>Business spain</p>
+                        <h4>Vocabulary</h4>
+                    </div>
+                    <span class="east material-symbols-outlined">
+                        east
+                    </span>
+                </div>
+            </div>
+        </main>
+        <aside>
+            <div class="logout">
+                <p>Logout</p>
+                <span class="material-symbols-outlined">
+                chip_extraction
+                </span>
+            </div>
+            <div class="img-pf">
+                <div class="img-icon">
+                    <img src="./image/download (2).png" alt="icon-pf">
+                </div>
+                <h3>Anna Morrison</h3>
+                <p>Student</p>
+            </div>
+            <div class="sujects">
+                <h5 class="logo">B2</h5>
+                <div class="subject">
+                    <h5>English</h5>
+                    <p>High intermediate</p>
+                </div>
+                <div class="subject-line">
+                    <div class="s-line">
+
+                    </div>
+                </div>
+            </div>
+            <div class="sujects">
+                <h5 class="logo">C1</h5>
+                <div class="subject">
+                    <h5>Spain</h5>
+                    <p>Advance</p>
+                </div>
+                <div class="subject-line">
+                    <div class="s-line" id="l-spn">
+
+                    </div>
+                </div>
+            </div>
+            <div class=" logout remind">
+                <p>Reminders</p>
+                <span class="material-symbols-outlined">
+                notifications
+                </span>
+            </div>
+            <div class="message">
+                <span class="material-symbols-outlined">
+                    info
+                </span>
+                <div class="m-right">
+                    <h5>Eng-Vocabulary test</h5>
+                    <p>24 Sep 2019, Friday</p>
+                </div>
+            </div>
+            <div class="message">
+                <span class=" material-symbols-outlined" id="email">
+                mail
+                </span>
+                <div class="m-right">
+                    <h5>Eng-Send grammar homework</h5>
+                    <p>29 Sep 2019, Wednesday</p>
+                </div>
+            </div>
+            <div class="message">
+                <span class="  material-symbols-outlined" id="email">
+                mail
+                </span>
+                <div class="m-right">
+                    <h5>Spanish - Send essey</h5>
+                    <p>05 Oct 2019, Monday</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
